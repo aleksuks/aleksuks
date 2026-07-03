@@ -1,4 +1,3 @@
-Apparently, being well-versed in both software and humanities isn't called 'useless', it's called being a Technical Writer.
 
 ## Connections:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/danilabgr) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abrut1s) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aleksandrasabrutis18@gmail.com) 
